@@ -4,7 +4,7 @@ Fine tune your CPU governor for perfect balance between battery life and perform
 
 Visit [the official thread in XDA](http://forum.xda-developers.com/android/software-hacking/mod-gov-tuner-project-29th-june-2016-t3407828) for support and governor requests!
 
-# EchoesHistory
+# SyslogProxy
 - Interactive
 - Conservative
 - Yankactive
